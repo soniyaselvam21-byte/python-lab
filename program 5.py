@@ -1,6 +1,2 @@
-if a>=0:
-    print("Positive")
-    if a%2==0:
-        print("Even")
-else:
-    print("Negative")
+numbers = (10,20,10,30,10)
+print(numbers.count(10))
